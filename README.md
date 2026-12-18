@@ -2,7 +2,7 @@
 Detection of single nucleotide polymorphisms (SNPs) associated with switches in transcription factor binding site motifs by the motif's Expected Recognition rate. 
 
 # Description
-SNPs define for each genomic position two alleles defined by two distinct nucleotides, a reference and alternative ones. The SNiPER tool takes an input list of SNPs and defines among them so called switches. A switch implies that there are two motifs mutually exclusively predicted in two alleles. i.e. one motif present/absent in the reference/alternative alleles, and another motifs is predicted conversely.
+SNPs define for each genomic position two alleles defined by two distinct nucleotides, a reference and alternative ones. The SNiPER tool takes an input list of SNPs and defines among them so called switches. A switch implies that there are two motifs mutually exclusively predicted in two alleles. i.e. the prediction of one motif arises/fades for the reference/alternative alleles, and another motifs is predicted conversely.
 
 # Requirements
 The source code is written in C++ language. To compile execubables from the source code you need:
