@@ -2,7 +2,7 @@
 Detection of single nucleotide polymorphisms (SNPs) associated with switches in transcription factor binding site motifs by the motif's Expected Recognition rate. 
 
 # Description
-SNPs define for each genomic position two alleles defined by two distinct nucleotides, a reference and alternative ones. The SNiPER tool takes an input list of SNPs and defines among them so called switches. A switch implies that there are two motifs mutually exclusively predicted in two alleles. i.e. the prediction of one motif arises/fades for the reference/alternative alleles, and another motifs is predicted conversely.
+A SNP for a genomic position define two alleles defined by two distinct nucleotides, a reference and alternative ones. The SNiPER tool takes an input list of SNPs and defines among them so called switches. A switch implies that there are two motifs of transcription factor binding sites mutually exclusively predicted in two alleles. i.e. the prediction of one motif arises/fades for the reference/alternative alleles, and another motifs is predicted conversely.
 
 # Requirements
 The source code is written in C++ language. To compile execubables from the source code you need:
@@ -36,3 +36,4 @@ cd ../run
 separate compilation of all source files in VC++
 
 # Algorithm
+Input data include a list of SNPs and a collection of human/mouse TFBS motifs ([Hocomoco, version 14](https://hocomoco14.autosome.org/)). An [input file with SNPs] should have the following columns: chromosome name, chromosome position,  (chromosomeMotif recognition scores are converted to the uniform scale (Tsukanov et al., 2022). For each motif and each recognition threshold, the expected recognition rate (ERR) is calculated on the whole-genome set of protein-coding gene promoters as the fraction of all tested positions carrying predicted sites. This give for each motif a table 'Recognition threshold  vs. −Log<sub>10</sub>(ERR)’. For each 
