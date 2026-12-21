@@ -46,3 +46,13 @@ Let for a pair of alleles S<sub>REF</sub> and S<sub>ALT</sub> are nucleotide seq
 + {ε(M<sub>i</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>i</sub>,S<sub>ALT</sub>) < ε<sub>N</sub>} - a site of M<sub>i</sub> emerges/fades in the reference/alternative allele;
 + {ε(M<sub>j</sub>,S<sub>ALT</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>j</sub>,S<sub>REF</sub>) < ε<sub>N</sub>} - a site of M<sub>j</sub> emerges/fades in the alternative/reference allele.
 
+# Source code and command line arguments
+1. path to whole genome sequences of chromosomes in plain format (the last symbol of path must be '/' and '\\' for Linux and Windows platforms, respectively), see the example of these files in PLAIN format for [the reference sequence of *S. cerevisiae* genome](https://github.com/parthian-sterlet/sniper/blob/main/genomes/sc64/Saccharomyces_cerevisiae.R64-1-1.dna.toplevel.fa) in [this folder](https://github.com/parthian-sterlet/sniper/tree/main/genomes/sc64) 
+2. species and genome release (values for mammals _H. sapiens_ hg38, hg19, _M. musculus_ mm39, m10, arabidopsis *Arabidopsis thaliana* (TAIR10) at10, and baker's yeast *Saccharomyces cerevisiae* R64-1-1 sc64). 
+3. input file - a list of SNPs in a described above format (e.g., a line for one SNP: rs544973988 chr22 42625602 G>C 0.05 Trait_type) 
+4. input binary files Score_ERR_table 
+5input TFClasss 
+6double ERRthresh 
+7output file_list 
+8output file_sta 
+9output file_tfdist
