@@ -42,6 +42,7 @@ The tool requires two recognition thresholds ε:
 + ε<sub>N</sub> defines an absence of predicted site even with a low affinity (default value of 3);
 + ε<sub>Y</sub> a presence of a reliable site with at least moderate affinity.
 
-Let for a pair of alleles S<sub>REF</sub> and S<sub>ALT</sub> are nucleotide sequences. To predicted a switch we require  meeting of one of two reciprocal criteria for certain motifs M<sub>i</sub> and  M<sub>j</sub>: 
-+ {ε(M<sub>1</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>1</sub>,S<sub>ALT</sub>) < ε<sub>Y</sub>} AND {ε(M<sub>2</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>1</sub>,S<sub>ALT</sub>) < ε<sub>Y</sub>}; this means emergence/fading of a site in the reference/alternative allele;
-+ {ε(M<sub>1</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>1</sub>,S<sub>ALT</sub>) < ε<sub>Y</sub>} this means emergence/fading of a site in the reference/alternative allele;
+Let for a pair of alleles S<sub>REF</sub> and S<sub>ALT</sub> are nucleotide sequences. To predicted a switch we require  meeting of both reciprocal criteria for certain motifs M<sub>i</sub> and  M<sub>j</sub>: 
++ {ε(M<sub>i</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>i</sub>,S<sub>ALT</sub>) < ε<sub>N</sub>} - a site of M<sub>i</sub> emerges/fades in the reference/alternative allele;
++ {ε(M<sub>j</sub>,S<sub>ALT</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>j</sub>,S<sub>REF</sub>) < ε<sub>N</sub>} - a site of M<sub>j</sub> emerges/fades in the alternative/reference allele.
+
