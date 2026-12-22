@@ -13,7 +13,7 @@ The source code is written in C++ language. To compile executables from the sour
 # Repository structure
 Folder [**src**](https://github.com/parthian-sterlet/sniper/tree/main/src) contains the [major](https://github.com/parthian-sterlet/sniper/blob/main/src/sniperr.cpp) and some supporting C++ source code files.  
 
-Folder [**run**](https://github.com/parthian-sterlet/sniper/tree/main/run) contains two command lines, implementing the tool pipeline for example RNA-seq data.
+Folder [**run**](https://github.com/parthian-sterlet/sniper/tree/main/run) contains two command lines, implementing the tool pipeline for an example list of SNP data.
 
 Folder [**examples**](https://github.com/parthian-sterlet/sniper/tree/main/bin/examples) contains files required as the functional examples of the tool.
 
@@ -56,3 +56,13 @@ Let for a pair of alleles S<sub>REF</sub> and S<sub>ALT</sub> are nucleotide seq
 7. output file - a list of predicted switching cases of allele-specific binding, a list includes SNP ID from dbSNP, its chromosome name and position, for the reference and alternative alleles are shown nucleotide types / ε values / motif IDs / TFClass numerical codes for TFs / TF names / family names / class names, and a trait name provided in input data, [example output list of predicted switches](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence_list).
 8. output file - a common statistics file includes: SNP ID from dbSNP; its chromosome name and position; a notation of an allele such as T>A, A>T,C or G>A,C,T; and a total count of predicted switch cases for input data, [example output statistics for predicted switches](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence_sta).
 9. output file - a distribution of predicted switches in the TFClass/Plant-TFClass hierarchy, [example output distribution of predicted switches](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence_tfdist). The output distribution for each TF displays its name, number of motifs per TF,	family and class names and TFClass numerical code of TF, a total number of predicted switches per TF, numbers of predicted switches per TF with emerging site in the reference and alternative alleles,	permille frequencies of switches in the reference and alternative alleles, [example output distribution for predicted switches](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence_tfdist)
+
+# Command line examples
+
+## Preliminary 1. Preparation of a whole genome in PLAIN format from the same genome in FASTA format
+
+## Preliminary 2. Computation of threshold for an arbitrary collection of TFBS motifs
+
+## Main. Switch search
+
+
