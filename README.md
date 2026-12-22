@@ -23,11 +23,12 @@ Folder [**genomes**](https://github.com/parthian-sterlet/sniper/tree/main/genome
 * In Linux system: 
 ```
 git clone https://github.com/parthian-sterlet/sniperr
-cd gromosega/run
+cd sniper/run
 chmod a+x build.sh
 ./build.sh
-cd ../genomes
-tar -xvzf protcod_dm6_m1kb_p100_tss_272tbp.tab.tar.gz
+cd ../examples
+cat h14core_hs1594.binary.tar.gz > h14core_hs1594.binary.tar.gz
+tar -xvzf h14core_hs1594.binary.tar.gz
 cd ../run
 
 ```
