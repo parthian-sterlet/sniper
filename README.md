@@ -1,8 +1,8 @@
-# SNiPER
-Detection of single nucleotide polymorphisms (SNPs) allele-specific switches associated with reciprocal transcription factor binding by the motif's Expected Recognition rate. 
+# Sniper
+Detection of allele-specific switches of transcription factor binding by single nucleotide polymorphisms (SNP) data and computed expected recognition rates (ERR) for the transcription factor binding site (TFBS) motif collection. 
 
 # Description
-A SNP for a genomic position define two alleles defined by two distinct nucleotides, a reference and alternative ones. The SNiPER tool takes an input list of SNPs and defines among them so called switches. A switch implies that there are two motifs of transcription factor binding sites mutually exclusively predicted in two alleles. i.e. the prediction of one motif arises/fades for the reference/alternative alleles, and another motifs is predicted conversely.
+A SNP means that at a single genomic position, there are two alleles defined by two different nucleotides, these alleles are called reference and alternative ones. The Sniper tool takes an input list of SNPs and finds among them so called switches [Abramov et al., 2021](https://doi.org/10.1038/s41467-021-23007-0). A switch implies that there are two transcription factors (TFs) with reciprocally predicted binding in the two alleles. i.e. the prediction of a binding motif for one TF arises/fades for the reference/alternative alleles, and motif for another another is predicted conversely, it arises/fades for the alternative/reference alleles. A case of predicted switch can imply a certain change in a pattern gene transcription regulationб up to complete activation or repression of gene expression.
 
 # Requirements
 The source code is written in C++ language. To compile executables from the source code you need:
@@ -64,5 +64,5 @@ Let for a pair of alleles S<sub>REF</sub> and S<sub>ALT</sub> are nucleotide seq
 ## Preliminary 2. Computation of threshold for an arbitrary collection of TFBS motifs
 
 ## Main. Switch search
-
+We illustrated Sniper tool with a Lactase persistence case in human ([Cohen et al., 2025](https://doi.org/10.1111/ahg.12575)). Lactase Persistence (LP) is the genetic trait that determines the continued expression of the enzyme lactase into adulthood. LP has undergone recent, rapid positive selection since the advent of animal domestication and dairying in some human populations. It was reviewed that genetic LP basis included two small relatively closely located clusters of two and three SNPs {rs4988235, rs41380347, rs41525747} and {rs869051967, rs869051967}. They located in the intron 13 if the [MCM6 gene](https://www.genenames.org/data/gene-symbol-report/hgnc_id/HGNC:6949), a neighbor of the [LCT gene](https://www.genenames.org/data/gene-symbol-report/hgnc_id/HGNC:6530) for lactase. While European / Middle East populations were linked only with the first cluster, African populations were related to both. A [review](https://doi.org/10.1111/ahg.12575) argued that LP in these human populations evolved through altered binding of the TFs POU2F1, GATA6, FOXA1 and ETS1 acting in concert. There were some _in vivo_ and _in vitro_ data supporting this hypothesis. The application of the Sniper confirmed that generally, alternative alleles have more reliable TFBS than reference alleles, and moreover, some potential TFs which bind the reference alleles are predicted. 
 
