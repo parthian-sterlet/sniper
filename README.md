@@ -2,7 +2,7 @@
 Detection of allele-specific switches of transcription factor binding by single nucleotide polymorphisms (SNP) data and computed expected recognition rates (ERR) for the transcription factor binding site (TFBS) motif collection. 
 
 # Description
-A SNP means that at a single genomic position, there are two alleles defined by two different nucleotides, these alleles are called reference and alternative ones. The Sniper tool takes an input list of SNPs and finds among them so called switches [Abramov et al., 2021](https://doi.org/10.1038/s41467-021-23007-0). A switch implies that there are two transcription factors (TFs) with reciprocally predicted binding in the two alleles. i.e. the prediction of a binding motif for one TF arises/fades for the reference/alternative alleles, and motif for another another is predicted conversely, it arises/fades for the alternative/reference alleles. A case of predicted switch can imply a certain change in a pattern gene transcription regulationб up to complete activation or repression of gene expression.
+A SNP means that at a single genomic position, there are two alleles defined by two different nucleotides, these alleles are called reference and alternative ones. The Sniper tool takes an input list of SNPs and finds among them so called switches ([Abramov et al., 2021](https://doi.org/10.1038/s41467-021-23007-0)). A switch implies that there are two transcription factors (TFs) with reciprocally predicted binding in the two alleles. i.e. the prediction of a binding motif for one TF arises/fades for the reference/alternative alleles, and motif for another another is predicted conversely, it arises/fades for the alternative/reference alleles. A case of predicted switch can imply a certain change in a pattern gene transcription regulationб up to complete activation or repression of gene expression.
 
 # Requirements
 The source code is written in C++ language. To compile executables from the source code you need:
@@ -26,10 +26,6 @@ git clone https://github.com/parthian-sterlet/sniperr
 cd sniper/run
 chmod a+x build.sh
 ./build.sh
-cd ../examples
-cat h14core_hs1594.binary.tar.gz > h14core_hs1594.binary.tar.gz
-tar -xvzf h14core_hs1594.binary.tar.gz
-cd ../run
 
 ```
 * In Windows system:
