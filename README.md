@@ -39,8 +39,8 @@ The tool requires two recognition thresholds ε:
 + ε<sub>Y</sub> a presence of a reliable site with at least moderate affinity.
 
 Let S<sub>REF</sub> and S<sub>ALT</sub> are short nucleotide sequences centered at the genome position of a given SNP for a pair of alleles. To predict a switch we should find at least two motifs M<sub>i</sub> and  M<sub>j</sub> satisfying two reciprocal criteria: 
-+ {ε(M<sub>i</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>i</sub>,S<sub>ALT</sub>) < ε<sub>N</sub>} - a site of M<sub>i</sub> emerges/fades in the reference/alternative allele;
-+ {ε(M<sub>j</sub>,S<sub>ALT</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>j</sub>,S<sub>REF</sub>) < ε<sub>N</sub>} - a site of M<sub>j</sub> emerges/fades in the alternative/reference allele.
++ {ε(M<sub>i</sub>,S<sub>REF</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>i</sub>,S<sub>ALT</sub>) < ε<sub>N</sub>} - a site of M<sub>i</sub> motif emerges/fades in the reference/alternative allele;
++ {ε(M<sub>j</sub>,S<sub>ALT</sub>) ≥ ε<sub>Y</sub> AND ε(M<sub>j</sub>,S<sub>REF</sub>) < ε<sub>N</sub>} - a site of M<sub>j</sub> motif emerges/fades in the alternative/reference allele.
 
 # Source code and command line arguments
 1. path to whole genome sequences of chromosomes in plain format (the last symbol of path must be '/' and '\\' for Linux and Windows platforms, respectively), see the example of these files in PLAIN format for [the reference sequence of *S. cerevisiae* genome](https://github.com/parthian-sterlet/sniper/blob/main/genomes/sc64/Saccharomyces_cerevisiae.R64-1-1.dna.toplevel.fa) in [this folder](https://github.com/parthian-sterlet/sniper/tree/main/genomes/sc64) 
@@ -55,9 +55,9 @@ Let S<sub>REF</sub> and S<sub>ALT</sub> are short nucleotide sequences centered 
 
 # Command line examples
 
-## Preliminary 1. Preparation of a whole genome in PLAIN format from the same genome in FASTA format
-
-## Preliminary 2. Computation of threshold for an arbitrary collection of TFBS motifs
+## Option 1. Download and prepare the genome and analyze it with a list of SNPs 
+## Option 2. Use ready genome in FASTA format and analyze it with a list of SNPs
+## Option 3. Use ready genome in PLAIN format and analyze it with a list of SNPs
 
 ## Main. Switch search
 We illustrated Sniper tool with a Lactase persistence case in human ([Cohen et al., 2025](https://doi.org/10.1111/ahg.12575)). Lactase Persistence (LP) is the genetic trait that determines the continued expression of the enzyme lactase into adulthood. LP has undergone recent, rapid positive selection since the advent of animal domestication and dairying in some human populations. It was reviewed that genetic LP basis included two small relatively closely located clusters of two and three SNPs {rs4988235, rs41380347, rs41525747} and {rs869051967, rs869051967}. They located in the intron 13 if the [MCM6 gene](https://www.genenames.org/data/gene-symbol-report/hgnc_id/HGNC:6949), a neighbor of the [LCT gene](https://www.genenames.org/data/gene-symbol-report/hgnc_id/HGNC:6530) for lactase. [Example input file](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence.txt) compiles these two clusters of five SNPs. While European / Middle East populations were linked only with the first cluster, African populations were related to both ([Cohen et al., 2025](https://doi.org/10.1111/ahg.12575)). This review concluded that LP in these human populations evolved through altered binding of the TFs POU2F1, GATA6, FOXA1 and ETS1 acting in concert. There were some _in vivo_ and _in vitro_ data supporting this hypothesis. Output data of the Sniper tool, [the list of predicted switches](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence_list) confirmed that (a) generally alternative alleles have more reliable TFBS than reference alleles, and (b) specific for alternative alleles binding of several mentioned above TFs is approved, and (c) potential TFs with binding the the reference alleles are predicted. 
