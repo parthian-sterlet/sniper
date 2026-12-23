@@ -26,6 +26,7 @@ git clone https://github.com/parthian-sterlet/sniperr
 cd sniper/run
 chmod a+x build.sh
 ./build.sh
+./genome_download.sh
 ```
 * In Windows system:
 
