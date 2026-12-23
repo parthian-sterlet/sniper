@@ -56,9 +56,8 @@ Let S<sub>REF</sub> and S<sub>ALT</sub> are short nucleotide sequences centered 
 
 # Command line examples
 
-## Option 1. Download and prepare the genome and analyze it with a list of SNPs 
-## Option 2. Use ready genome in FASTA format and analyze it with a list of SNPs
-## Option 3. Use ready genome in PLAIN format and analyze it with a list of SNPs
+## Option 1. Download and prepare the genome and analyze it 
+## Option 2. Use ready genome in FASTA format and analyze it
 
 ## Main. Switch search
 We illustrated Sniper tool with a Lactase persistence case in human ([Cohen et al., 2025](https://doi.org/10.1111/ahg.12575)). Lactase Persistence (LP) is the genetic trait that determines the continued expression of the enzyme lactase into adulthood. LP has undergone recent, rapid positive selection since the advent of animal domestication and dairying in some human populations. It was reviewed that genetic LP basis included two small relatively closely located clusters of two and three SNPs {rs4988235, rs41380347, rs41525747} and {rs869051967, rs869051967}. They located in the intron 13 if the [MCM6 gene](https://www.genenames.org/data/gene-symbol-report/hgnc_id/HGNC:6949), a neighbor of the [LCT gene](https://www.genenames.org/data/gene-symbol-report/hgnc_id/HGNC:6530) for lactase. [Example input file](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence.txt) compiles these two clusters of five SNPs. While European / Middle East populations were linked only with the first cluster, African populations were related to both ([Cohen et al., 2025](https://doi.org/10.1111/ahg.12575)). This review concluded that LP in these human populations evolved through altered binding of the TFs POU2F1, GATA6, FOXA1 and ETS1 acting in concert. There were some _in vivo_ and _in vitro_ data supporting this hypothesis. Output data of the Sniper tool, [the list of predicted switches](https://github.com/parthian-sterlet/sniper/blob/main/examples/Lactase_persistence_list) confirmed that (a) generally alternative alleles have more reliable TFBS than reference alleles, and (b) specific for alternative alleles binding of several mentioned above TFs is approved, and (c) potential TFs with binding the the reference alleles are predicted. 
